@@ -1,0 +1,14 @@
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.csproj.AssemblyReference.cache
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.DashboardForm.resources
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.Properties.Resources.resources
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.csproj.GenerateResource.cache
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.csproj.CoreCompileInputs.cache
+C:\Users\reyes\source\repos\InventoryDB\bin\Debug\InventoryDB.exe.config
+C:\Users\reyes\source\repos\InventoryDB\bin\Debug\InventoryDB.exe
+C:\Users\reyes\source\repos\InventoryDB\bin\Debug\InventoryDB.pdb
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.Form1.resources
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.exe
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.pdb
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.ProductsForm.resources
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.InventoryForm.resources
+C:\Users\reyes\source\repos\InventoryDB\obj\Debug\InventoryDB.LocationsForm.resources
